@@ -1,1 +1,3 @@
-Welcome to the cbuild wiki!
+Cbuild is a builder for c modules
+
+* Index of published [modules](../Modules)
